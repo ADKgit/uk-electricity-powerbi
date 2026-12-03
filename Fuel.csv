@@ -1,0 +1,12 @@
+Fuel,Fuel Name,Category,Low Carbon,Order
+COAL,Coal,Fossil,No,1
+GAS,Gas,Fossil,No,2
+NUCLEAR,Nuclear,Nuclear,Yes,3
+WIND,Wind (grid),Renewable,Yes,4
+WIND_EMB,Wind (embedded),Renewable,Yes,5
+SOLAR,Solar,Renewable,Yes,6
+HYDRO,Hydro,Renewable,Yes,7
+BIOMASS,Biomass,Renewable,Yes,8
+IMPORTS,Imports,Imports,Not classified,9
+STORAGE,Storage,Storage,Not classified,10
+OTHER,Other,Other,Not classified,11
